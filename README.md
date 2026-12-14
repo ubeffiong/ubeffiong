@@ -5,7 +5,7 @@
 I build health information systems and genomic analysis tools that turn clinical, laboratory, surveillance and sequence data into action, from hospital wards to national emergency operations centres.
 
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0004--2463--2501-a6ce39?logo=orcid&logoColor=white)](https://orcid.org/0009-0004-2463-2501)
-[Portfolio](https://ubeffiong.github.io/portfolio/Portfolio/index.html) · [LinkedIn](https://www.linkedin.com/in/ubokobong-effiong-852650144/) · ubokobongokon@gmail.com
+[Portfolio](https://ubeffiong.github.io/portfolio/index.html) · [LinkedIn](https://www.linkedin.com/in/ubokobong-effiong-852650144/) · ubokobongokon@gmail.com
 
 ## What I work on
 
